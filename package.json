@@ -1,0 +1,51 @@
+{
+  "name": "duskforge-dark",
+  "displayName": "Duskforge Dark",
+  "description": "A warm dark theme for PHP and web development, inspired by the classic Darcula look, with a unified single-tone workbench. Unofficial and not affiliated with JetBrains.",
+  "version": "1.0.0",
+  "publisher": "hungu",
+  "license": "MIT",
+  "author": {
+    "name": "Abdullah Al Shakib"
+  },
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": ["Themes"],
+  "keywords": [
+    "dark theme",
+    "php",
+    "darcula-inspired",
+    "warm dark",
+    "monokai alternative"
+  ],
+  "galleryBanner": {
+    "color": "#2B2B2B",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hungu-labs/duskforge-dark.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hungu-labs/duskforge-dark/issues"
+  },
+  "homepage": "https://github.com/hungu-labs/duskforge-dark#readme",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Duskforge Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/duskforge-dark-color-theme.json"
+      }
+    ],
+    "configurationDefaults": {
+      "editor.fontFamily": "'JetBrains Mono', Menlo, Monaco, 'Courier New', monospace",
+      "editor.fontSize": 13,
+      "editor.lineHeight": 1.6,
+      "terminal.integrated.fontFamily": "'JetBrains Mono', Menlo, Monaco, 'Courier New', monospace",
+      "terminal.integrated.fontSize": 13,
+      "terminal.integrated.lineHeight": 1.6
+    }
+  }
+}

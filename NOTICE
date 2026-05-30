@@ -1,0 +1,20 @@
+Duskforge Dark
+Copyright (c) 2026 Hungu
+
+This theme's color values were adapted from color schemes published in the
+JetBrains IntelliJ Community project:
+
+    https://github.com/JetBrains/intellij-community
+
+Those resources are distributed under the Apache License, Version 2.0:
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Specifically, hex color values were referenced from the classic Darcula editor
+color scheme and the Islands dark workbench theme contained in that project,
+then re-mapped to Visual Studio Code's theming model. No source files from the
+IntelliJ Community project are included or redistributed in this extension.
+
+"Darcula", "PhpStorm", "IntelliJ IDEA", and "JetBrains Mono" are trademarks of
+JetBrains s.r.o. This project is independent and is not affiliated with,
+endorsed by, or sponsored by JetBrains s.r.o.
